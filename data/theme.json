@@ -4,69 +4,69 @@
       {
         "label": "primary",
         "color": {
-          "red": 74,
-          "green": 122,
-          "blue": 155,
+          "red": 246,
+          "green": 109,
+          "blue": 46,
           "alpha": 1
         },
-        "hex": "#4a7a9b",
+        "hex": "#F66D2E",
         "accessibility": {
-          "luminance": 0.17,
-          "luminancePercent": "17%",
-          "recommendedTextColor": "#ffffff",
-          "contrastRatio": 4.6,
-          "wcagRating": "AA"
+          "luminance": 0.31,
+          "luminancePercent": "31%",
+          "recommendedTextColor": "#000000",
+          "contrastRatio": 7.15,
+          "wcagRating": "AAA"
         }
       },
       {
         "label": "secondary",
         "color": {
-          "red": 61,
-          "green": 100,
-          "blue": 128,
+          "red": 184,
+          "green": 81,
+          "blue": 34,
           "alpha": 1
         },
-        "hex": "#3d6480",
+        "hex": "#b85122",
         "accessibility": {
-          "luminance": 0.12,
-          "luminancePercent": "12%",
+          "luminance": 0.16,
+          "luminancePercent": "16%",
           "recommendedTextColor": "#ffffff",
-          "contrastRatio": 5.9,
+          "contrastRatio": 4.96,
           "wcagRating": "AA"
         }
       },
       {
         "label": "accent",
         "color": {
-          "red": 34,
-          "green": 77,
-          "blue": 131,
+          "red": 2,
+          "green": 117,
+          "blue": 216,
           "alpha": 1
         },
-        "hex": "#224D83",
+        "hex": "#0275D8",
         "accessibility": {
-          "luminance": 0.07,
-          "luminancePercent": "7%",
+          "luminance": 0.18,
+          "luminancePercent": "18%",
           "recommendedTextColor": "#ffffff",
-          "contrastRatio": 8.55,
-          "wcagRating": "AAA"
+          "contrastRatio": 4.63,
+          "wcagRating": "AA"
         }
       },
       {
         "label": "text",
         "color": {
-          "red": 34,
-          "green": 77,
-          "blue": 131,
+          "red": 102,
+          "green": 102,
+          "blue": 102,
           "alpha": 1
         },
-        "hex": "#224D83",
+        "hex": "#666666",
         "accessibility": {
-          "luminance": 0.07,
-          "luminancePercent": "7%",
+          "luminance": 0.13,
+          "luminancePercent": "13%",
           "recommendedTextColor": "#ffffff",
-          "contrastRatio": 8.55,
-          "wcagRating": "AAA"
+          "contrastRatio": 5.74,
+          "wcagRating": "AA"
         }
       },
       {
@@ -123,17 +123,17 @@
       {
         "label": "topbar-dark",
         "color": {
-          "red": 61,
-          "green": 100,
-          "blue": 128,
+          "red": 184,
+          "green": 81,
+          "blue": 34,
           "alpha": 1
         },
-        "hex": "#3d6480",
+        "hex": "#b85122",
         "accessibility": {
-          "luminance": 0.12,
-          "luminancePercent": "12%",
+          "luminance": 0.16,
+          "luminancePercent": "16%",
           "recommendedTextColor": "#ffffff",
-          "contrastRatio": 5.9,
+          "contrastRatio": 4.96,
           "wcagRating": "AA"
         }
       }
@@ -141,76 +141,76 @@
     "typography": [
       {
         "label": "font",
-        "font": "'Verdana', helvetica, arial, sans-serif"
+        "font": "'sans-serif', helvetica, arial, sans-serif"
       },
       {
         "label": "font-title",
-        "font": "'Montserrat', sans-serif"
+        "font": "'Goudy', sans-serif"
       }
     ],
-    "logo_url": "https://www.taortho.com/assets/images/logo.png",
+    "logo_url": "https://www.metzorthodontics.com/assets/img/page/metz-logo-header.png",
     "logo_config": {
       "type": "url",
       "variant": "light",
-      "url": "https://www.taortho.com/assets/images/logo.png"
+      "url": "https://www.metzorthodontics.com/assets/img/page/metz-logo-header.png"
     },
     "logo_colors": {
       "colors": [
         {
-          "hex": "#3f9ff4",
-          "luminosity_percent": 32,
-          "count": 3
+          "hex": "#8a5628",
+          "luminosity_percent": 12,
+          "count": 21
         },
         {
-          "hex": "#3c9bf0",
-          "luminosity_percent": 31,
-          "count": 3
+          "hex": "#8b5629",
+          "luminosity_percent": 12,
+          "count": 14
         },
         {
-          "hex": "#3c9bf1",
-          "luminosity_percent": 31,
-          "count": 3
+          "hex": "#8a5729",
+          "luminosity_percent": 12,
+          "count": 14
         },
         {
-          "hex": "#3e9bf0",
-          "luminosity_percent": 31,
-          "count": 2
+          "hex": "#8b5729",
+          "luminosity_percent": 12,
+          "count": 10
         },
         {
-          "hex": "#3d9df3",
-          "luminosity_percent": 32,
-          "count": 2
+          "hex": "#8a5629",
+          "luminosity_percent": 12,
+          "count": 9
         },
         {
-          "hex": "#090707",
-          "luminosity_percent": 0,
-          "count": 2
+          "hex": "#4b604e",
+          "luminosity_percent": 10,
+          "count": 8
         },
         {
-          "hex": "#070507",
-          "luminosity_percent": 0,
-          "count": 2
+          "hex": "#8a5728",
+          "luminosity_percent": 12,
+          "count": 8
         },
         {
-          "hex": "#3da1f8",
-          "luminosity_percent": 33,
-          "count": 2
+          "hex": "#8b5728",
+          "luminosity_percent": 12,
+          "count": 6
         },
         {
-          "hex": "#3d9ff2",
-          "luminosity_percent": 32,
-          "count": 1
+          "hex": "#8b5628",
+          "luminosity_percent": 12,
+          "count": 6
         },
         {
-          "hex": "#3e9ef5",
-          "luminosity_percent": 32,
-          "count": 1
+          "hex": "#4b614e",
+          "luminosity_percent": 11,
+          "count": 4
         }
       ],
-      "dominant_color": "#3f9ff4",
-      "avg_luminosity": 25.6,
+      "dominant_color": "#8a5628",
+      "avg_luminosity": 11.8,
       "is_light": false
     },
-    "favicon_url": "https://www.taortho.com/assets/images/icons/favicon.png"
+    "favicon_url": "https://www.metzorthodontics.com/assets/img/fav/apple-touch-icon-57x57.png"
   }
 }
